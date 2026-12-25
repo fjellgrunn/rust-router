@@ -1,4 +1,10 @@
+[![Fjell Router · Rust. Connect routes to domain operations.](https://raw.githubusercontent.com/fjellgrunn/.github/852d51c72c2be6148576036a765d66b113c54f45/art/rust-router.jpg)](https://getfjell.com/express-router.html?language=rust)
+
+[Field guide](https://getfjell.com/express-router.html?language=rust) · [Diagram](https://getfjell.com/diagrams.html?language=rust#flow-express-router) · [Connections](https://getfjell.com/architecture.html?language=rust#part-express-router) · [Playbook](https://github.com/fjellgrunn/rust-router/blob/6f4b3e274ac1b4edabcd86568efbf7112e12c906/docs/playbooks.md) · [For agents](https://getfjell.com/agents.html)
+
 # Fjell router for Rust
+
+> Map a path to an operation. Check that the URL and the record name the same parent before passing a change to storage.
 
 **Source preview · Rust 1.89+ · Apache-2.0**
 
